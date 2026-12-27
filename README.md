@@ -20,7 +20,8 @@ CRP [switch]... inputfilename [switch]... [outputfilename] [switch]...
                       and encrypt take a random number if switch omited.
                       In this case this number writed to output file name.
     /R                not renames output file at encrypt (only with /N switch
-                      and decrypt must with same /N switch)
+                      and decrypt must with same /N switch).
+Get password with dialog if /P switch omitted.
 
 Samples:
    CRP myfile /N12345678 /Pmypass /R
@@ -28,7 +29,6 @@ Samples:
    CRP myfile.ext /Nfedcba98 /Pmypass
              (encrypt myfile.ext to myfile.ext_FEDCBA98.crp)
    CRP myfile.ext_FEDCBA98.crp /Pmypass
-             (decrypt myfile.ext_FEDCBA98.crp to myfile.ext).
-Get password with dialog if /P switch omitted.
+             (decrypt myfile.ext_FEDCBA98.crp to myfile.ext)
 ```
 
