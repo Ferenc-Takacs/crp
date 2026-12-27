@@ -304,7 +304,7 @@ int _tmain(int argc, TCHAR* argv[])
       }
 		printf(
 "\nCRP - encrypt or decrypt files\n"
-"Copyright - 2008 ferenc.takacs@jura.hu\n"
+"Copyright - 2008 Ferenc Takacs\n"
 "Symmetric crypting with 32 bits granulate,\n"
 "pseudo random key with pseudo random length,\n"
 "key length minimum cc. 10^33, maximum cc. 10^37 bytes.\n"
