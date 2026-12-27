@@ -28,6 +28,7 @@ Samples:
    CRP myfile.ext /Nfedcba98 /Pmypass
              (encrypt myfile.ext to myfile.ext_FEDCBA98.crp)
    CRP myfile.ext_FEDCBA98.crp /Pmypass
-             (decrypt myfile.ext_FEDCBA98.crp to myfile.ext)
+             (decrypt myfile.ext_FEDCBA98.crp to myfile.ext).
+Get password with dialog if /P switch omitted.
 ```
 
