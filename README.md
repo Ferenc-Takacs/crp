@@ -1,5 +1,7 @@
-"# crp" 
 
+
+
+```
 CRP - encrypt or decrypt files
 Copyright - 2008 Ferenc Takacs
 Symmetric crypting with 32 bits granulate,
@@ -27,5 +29,5 @@ Samples:
              (encrypt myfile.ext to myfile.ext_FEDCBA98.crp)
    CRP myfile.ext_FEDCBA98.crp /Pmypass
              (decrypt myfile.ext_FEDCBA98.crp to myfile.ext)
-
+```
 
